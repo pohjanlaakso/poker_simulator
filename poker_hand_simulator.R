@@ -84,7 +84,7 @@ server <- function(input, output, session) {
       rv$count <- 0  # Reset count on reshuffle
     }
   })
-  
+
   # Place bet
   observeEvent(input$bet, {
     req(rv$bankroll > 0)
